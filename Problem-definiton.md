@@ -1,0 +1,18 @@
+## NEED STATEMENT :
+### Automatic wending machine
+## 1.1 QUESTIONS AND ANSWERS
+|SL.No|Observations|Requirements or needs|
+|-----|------------|---------------------|
+|1.|what are the features of the bot ?|The bot should detect the obstacles automatically and it should be photosensitive|
+|2.|what should be the speed of the bot ?|speed enough for friendly use|
+|3.|What should be the means of the power to the bot ?|The bot should have rechargeable batery|
+|4.|what should be the weight of the bot ?| easily portable |
+|5.|what are the dimensions of the bot ?|The bot should be 1ftX0.3ftX0.1ft|
+|6.|what is the budget for the bot ?|The bot should cost under 3K rupees|
+|7.|should it be remotely controlled ?|either way is fine|
+|8.|On what means the bot should move ?|The bot should have legs|
+|9.|How much power should the bot consume ?|less enough|
+|10.|For how long the bot should work ?|more than 2hrs|
+|11.|How should the bot detect the obstacles ?|blinking lights|
+|12.|What should be the size of the bot ?|small|
+|13.|Is the bot semi-automatic or fully automatic ?|fully automatic|
