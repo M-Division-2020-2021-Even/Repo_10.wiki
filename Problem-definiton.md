@@ -16,3 +16,5 @@
 |11.|How should the bot detect the obstacles ?|blinking lights|function|
 |12.|What should be the size of the bot ?|small|objective|
 |13.|Is the bot semi-automatic or fully automatic ?|fully automatic|objective|
+### Problem definition
+Design a fully automatic biomimic bot. which is able to detect obstacles and sensitive to light and vary its speed automatically and made of durable and cheap material and consume less power efficiently.The bot should be easy to carry and must not exceed the volume of 1ftX0.3ftX0.1ft and should be able to work more than two hours the budget of the bot should not exceed 3000 rupees, the bot should have rechargeable battery and should have legs
