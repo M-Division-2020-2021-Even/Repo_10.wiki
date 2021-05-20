@@ -8,7 +8,7 @@
 |3.|What should be the means of the power to the bot ?|The bot should have a rechargeable batery|constraint|
 |4.|what should be the weight of the bot ?| easily portable | objective|
 |5.|what are the dimensions of the bot ?|The bot should be 1ftX0.3ftX0.1ft|constraint|
-|6.|what is the budget for the bot ?| 3000 rupees|constraint|
+|6.|what is the budget for the bot ?| Rs .3000/-|constraint|
 |7.|should it be remotely controlled ?|, either way, is fine|objective|
 |8.|what should the bot do ?|The bot should walk |function|
 |9.|How much power should the bot consume ?|less enough|objective|
