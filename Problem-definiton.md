@@ -14,8 +14,7 @@
 |9.|How much power should the bot consume ?|less enough|objective|
 |10.|For how long the bot should work ?|more than 2hrs|constraint|
 |11.| should the bot acknowledge the user ?|yes|objective|
-|12.|What should be the size of the bot ?|small for friendly use|objective|
-|13.|Is the bot semi-automatic or fully automatic ?|fully automatic|objective|
-|14.|What are the extra features of the bot?|the bot should be photo sensitive|function|
+|12.|Is the bot semi-automatic or fully automatic ?|fully automatic|objective|
+|13.|What are the extra features of the bot?|the bot should be photo sensitive|function|
 ### Problem definition
-Design a fully automatic biomimic bot. which is able to detect obstacles and sensitive to light and vary its speed automatically and made of durable and cheap material and consume less power efficiently.The bot should be easy to carry and must not exceed the volume of 1ftX0.3ftX0.1ft and should be able to work more than two hours the budget of the bot should not exceed 3000 rupees, the bot should have rechargeable battery and should have legs
+Design a fully automatic biomimic bot. which is able to detect obstacles and sensitive to light and vary its speed automatically and made of durable and cheap material and consume less power efficiently. The bot should be easy to carry and must not exceed the volume of 1ftX0.3ftX0.1ft and should be able to work more than two hours the budget of the bot should not exceed 3000 rupees, the bot should have a rechargeable battery and should have legs
